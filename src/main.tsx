@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, lazy, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import "@fontsource/anton/latin-400.css";
-import "@fontsource-variable/plus-jakarta-sans";
+
 import "./style.css";
 import {
   type Data,
