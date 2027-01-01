@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://ksyncode-minisoccer.vercel.app/sitemap.xml

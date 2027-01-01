@@ -1,0 +1,28 @@
+{
+  "name": "ksyncode-minisoccer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "prettier --check src api && tsc"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
+    "@fontsource/anton": "^6.0.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
